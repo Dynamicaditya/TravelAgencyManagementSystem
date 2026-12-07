@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Register - Travel Agency</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <span class="logo">Travel Agency</span>
+    <a href="/index.html">Home</a>
+    <a href="/packages">View Packages</a>
+    <a href="/register.html">Register</a>
+    <a href="/book">Book a Package</a>
+  </div>
+
+  <div class="container">
+    <h1>Customer Registration</h1>
+
+    <!-- When the button is clicked, the browser sends these fields to /register-customer using POST -->
+    <form action="/register-customer" method="post">
+
+      <label>Full Name</label>
+      <input type="text" name="name" required>
+
+      <label>Email</label>
+      <input type="email" name="email" required>
+
+      <label>Phone Number</label>
+      <input type="text" name="phone" pattern="[0-9]{10}" title="Enter a 10 digit phone number" required>
+
+      <label>City</label>
+      <input type="text" name="city">
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <div class="footer">Travel Agency Management System - College Project</div>
+
+</body>
+</html>
